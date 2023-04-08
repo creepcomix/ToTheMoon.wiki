@@ -1,1 +1,1 @@
-The moon dimension portal can be created by placing 14 Moon Stone in a vertical rectangle (same formation as a Nether portal).
+The moon dimension portal can be created by placing 14x Moon Stone in a vertical rectangle (same formation as a Nether portal).
