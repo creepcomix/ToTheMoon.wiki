@@ -1,0 +1,1 @@
+Moon Stone Shards are necessary to craft a Moon Dimension Portal Ignitor. It can be obtained by smelting 1 Raw Moon Stone.
